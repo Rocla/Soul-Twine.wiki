@@ -24,8 +24,25 @@ Please check out the [[features]] for a complete view of the game structure.
 
 ## Primary
 
-- 
+- Nao, the host body:
+ - Creating a wifi at startup
+
+- Soul Keeper:
+ - Connect to Nao on the same wifi network
+ - Send XML
+ - Send Commands: Sit, Stand up, Turn left, Turn right, Go forward, Go backward
+ - Play plist with particle effects
+ - Move particles with the finger
+ - Particle moving randomly on the front screen
 
 ## Secondary
 
-- 
+- Nao, the host body:
+ - Take life choreography
+ - Losing life choreography
+ - Facial recognition
+ - Teach movements by moving Nao's arms
+
+- Soul Keeper:
+ - Chat (AIML)
+ - Teach sequences of commands (standup, go forward, sit, etc...)
