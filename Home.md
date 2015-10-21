@@ -10,5 +10,4 @@ An android soul on your smartphone transferable to a real android.
 - [Gantt](https://app.ganttpro.com/shared/token/90e12f075cea6a26dfedece94c62d3564d8995a61adfb6bcda7115698838564d)
 - [[Work Logs]]
 - [[Features]]
-- [[Versions]]
 - [[Library]]
