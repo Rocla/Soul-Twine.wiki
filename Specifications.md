@@ -46,3 +46,10 @@ Please check out the [[features]] for a complete view of the game structure.
 - Soul Keeper:
  - Chat (AIML)
  - Teach sequences of commands (standup, go forward, sit, etc...)
+
+## Android technologies used
+
+- FPS Performance measurements (particles)
+- Persistance storage for AI
+- Wifi for communication between the smartphone and Nao
+- (maybe using the gyroscope for randomisation of the particles motion)
