@@ -1,5 +1,8 @@
 # Links
 
+## [Particle Editor online](http://onebyonedesign.com/flash/particleeditor/)
+- Create plist files
+
 ## [Particle Explosion example](http://examples.javacodegeeks.com/android/games/canvas/particle-explosion-example/)
 
 ## [The NAO-Base Choreographies](http://funlab.nd.edu/the-nao-base/)
